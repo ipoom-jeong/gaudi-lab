@@ -170,3 +170,7 @@ html{scroll-behavior:smooth;scroll-padding-top:120px}a:focus-visible,summary:foc
 .engineers-day-album .album-story{max-width:900px;margin:-8px 0 28px;color:var(--muted)}
 .engineers-day-album .album-story p{margin:0 0 12px}
 @media(max-width:700px){.engineers-day-album .album-story{margin-top:0}}
+
+/* Paper recognition is secondary to the title, separate from topic tags. */
+.publication .pub-awards{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0 0 14px}
+.publication .pub-award{display:inline-block;max-width:100%;padding:3px 9px;border:1px solid #e4d8b8;border-radius:5px;background:#faf6eb;color:#765519;font-size:.875rem;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
